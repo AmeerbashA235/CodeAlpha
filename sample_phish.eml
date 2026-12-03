@@ -1,0 +1,10 @@
+From: attacker@example.com
+To: victim@example.com
+Subject: Urgent Account Verification
+Return-Path: attacker@example.com
+Reply-To: attacker@example.com
+Authentication-Results: spf=fail; dkim=fail; dmarc=fail
+Received: from mail.example.com (192.168.1.10)
+Received: from server.example.com (10.0.0.5)
+
+This is a sample phishing email for laboratory testing.
